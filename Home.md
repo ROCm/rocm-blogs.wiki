@@ -2,8 +2,9 @@ Welcome to the rocm-blogs wiki!
 
 In this user guide we will cover the process of creating a blog for the ROCm Blogs site covering writing style tips to the workflow process.
 
-# How to Write a Tech Blog: Style Guidelines1. Readers first. Recognize your blog’s readership and put them first: AMD Tech Blogs target the world. Widen the scope of your blog as much as possible. 
+# How to Write a Tech Blog: Style Guidelines 
 
+1. Readers first. Recognize your blog’s readership and put them first: AMD Tech Blogs target the world. Widen the scope of your blog as much as possible. 
 2. Consider your goals and deliverables. Outline clear and simple goals for your blog. These goals should be detailed and reflected throughout the blog, from the title onwards. Carefully align the blog's content with its goals, and make sure the blog delivers on its promise.
 3. Technical focus. [AMD ROCm™ Tech Blogs](https://rocm.blogs.amd.com/)' goal is ultimately to inform readers about the technical aspects of our technology and how it can be used, not to sell them our technology. Make sure your blog has a strong technical emphasis and focus, providing new technical knowledge, insight and know-how.
 4. Converse with your reader. Blogs must be extremely accessible, simple to read and to follow. Write your blog in conversational style: simpler terms and words, and shorter sentences and paragraphs are preferable. 
