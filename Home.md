@@ -52,6 +52,8 @@ In the event that one of these checks fails the PR will have an X beside it inst
 
 It's important that you can see what your blog will look like before it's live. To do this you can look in the same place as the linting checks are and there will be a link that says docs/readthedocs.com:advanced-micro-devices-rocm-blogs and clicking on it will lead to a render of the blog site. From the blog site you can look in recent blogs and select yours to view it.
 
+<img width="662" height="350" alt="Screenshot 2025-09-18 145744" src="https://github.com/user-attachments/assets/c8de4859-0db7-4156-9539-76c772a3f0f5" />
+
 # Final Remarks
 
 ROCm Blogs allows external contributors such as yourself to share technologies and innovations related to AMD providing easily digestible and accessible content to all types of developers and AMD users.
